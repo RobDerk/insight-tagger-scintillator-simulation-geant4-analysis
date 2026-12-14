@@ -16,7 +16,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 DATA_ROOT = Path("/home/derksen/Desktop/geant4/Scintillation_Simulation_build/data")
 
 # Daten liegen unter data/<Material>/<Energie>/<Länge>mm.csv
-MATERIAL_FOLDERS = ["EJ230", "EJ232", "EJ232Q05", "EJ228"]
+MATERIAL_FOLDERS = ["EJ230", "EJ232", "EJ232Q05", "EJ228", "BC422"]
 ENERGY_FOLDERS = ["1MeV", "2MeV", "1GeV"]
 
 if len(sys.argv) == 3:
